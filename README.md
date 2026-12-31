@@ -6,7 +6,7 @@ Proyek ini merupakan implementasi dan analisis perbandingan dua algoritma **Sort
 ### Anggota Kelompok
 - **Siti Miftahul Farihah** — *(202510370110222)*
 - **Fevian Setiawan Putri** — *(202510370110254)*
-- **R A. Djasmin Dzikra Maharani** — *(202510370110256)*
+- **R A. Djasmin irdina Dzikra Maharani** — *(202510370110256)*
 
 ### Deskripsi Studi Kasus & Data
 - **Studi Kasus:** Toko Online
